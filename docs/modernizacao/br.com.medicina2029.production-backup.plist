@@ -7,9 +7,14 @@
     <key>ProgramArguments</key>
     <array>
         <string>/Users/brunoantunes/.local/node-v24.21.0-darwin-arm64/bin/node</string>
-        <string>/Users/brunoantunes/Documents/Projetos IA/medicina_2029-main/scripts/db/backup-production-engine.mjs</string>
+        <string>/Users/brunoantunes/.medicina2029/bin/backup-production-engine.mjs</string>
         <string>--scheduled</string>
     </array>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/opt/libpq/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+    </dict>
     <key>StartCalendarInterval</key>
     <dict>
         <key>Hour</key>
